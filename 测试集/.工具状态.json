@@ -1,0 +1,36 @@
+{
+  "time": "2026-06-22T04:25:13.684809",
+  "tools": [
+    {
+      "name": "ATOMCODE",
+      "available": true,
+      "path": "C:\\Users\\2026\\AppData\\Local\\AtomCode\\atomcode.exe",
+      "error": ""
+    },
+    {
+      "name": "Hermes",
+      "available": true,
+      "path": "C:\\Users\\2026\\bin\\hermes",
+      "error": ""
+    },
+    {
+      "name": "CodeBuddy",
+      "available": false,
+      "path": "C:\\Users\\2026\\AppData\\Roaming\\npm\\codebuddy",
+      "error": "[WinError 193] %1 不是有效的 Win32 应用程序。"
+    },
+    {
+      "name": "Python",
+      "available": true,
+      "path": "C:\\Users\\2026\\AppData\\Local\\hermes\\hermes-agent\\venv\\Scripts\\python.exe",
+      "error": ""
+    },
+    {
+      "name": "Git",
+      "available": false,
+      "path": "git",
+      "error": "文件不存在"
+    }
+  ],
+  "healthy": 3
+}

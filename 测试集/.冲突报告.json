@@ -1,0 +1,25 @@
+{
+  "time": "2026-06-22T04:25:13.790391",
+  "conflicts": [
+    {
+      "type": "语义相反",
+      "rule1": "测试先行",
+      "rule2": "防编造",
+      "conflict": "'必须' vs '禁止'",
+      "affected": [
+        "Hermes"
+      ],
+      "severity": "高"
+    },
+    {
+      "type": "语义相反",
+      "rule1": "自检验证",
+      "rule2": "防编造",
+      "conflict": "'必须' vs '禁止'",
+      "affected": [
+        "Hermes"
+      ],
+      "severity": "高"
+    }
+  ]
+}
